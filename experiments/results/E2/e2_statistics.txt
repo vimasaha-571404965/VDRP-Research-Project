@@ -1,0 +1,47 @@
+
+Loaded: answer_key.csv
+Rows: 1
+Columns: ['paper_id', 'seed_missing', 'split_missing', 'cleaning_missing', 'hyperparameters_missing', 'dataset_link_missing', 'metric_name_missing']
+
+Loaded: vdrp_predictions.csv
+Rows: 1
+Columns: ['paper_id', 'seed_missing', 'split_missing', 'cleaning_missing', 'hyperparameters_missing', 'dataset_link_missing', 'metric_name_missing']
+
+Loaded: annotator_A.csv
+Rows: 1
+Columns: ['paper_id', 'seed_missing', 'split_missing', 'cleaning_missing', 'hyperparameters_missing', 'dataset_link_missing', 'metric_name_missing']
+
+Loaded: annotator_B.csv
+Rows: 1
+Columns: ['paper_id', 'seed_missing', 'split_missing', 'cleaning_missing', 'hyperparameters_missing', 'dataset_link_missing', 'metric_name_missing']
+Detected identifier in answer_key.csv: paper_id
+Detected identifier in vdrp_predictions.csv: paper_id
+Detected identifier in annotator_A.csv: paper_id
+Detected identifier in annotator_B.csv: paper_id
+
+======================================
+         E2 EXPERIMENT RESULTS
+======================================
+Matched Papers       : 1
+--------------------------------------
+True Positive (TP)   : 3
+False Positive (FP)  : 0
+False Negative (FN)  : 0
+True Negative (TN)   : 1
+--------------------------------------
+Evaluated            : 4
+Undetermined         : 2
+Total Predictions    : 6
+--------------------------------------
+Precision            : 100.00%
+Recall               : 100.00%
+F1 Score             : 100.00%
+Accuracy             : 100.00%
+Coverage             : 66.67%
+--------------------------------------
+Reviewer Agreement   : 100.00%
+Agreement Count      : 6/6
+Cohen's Kappa : 1.0000
+======================================
+E2 CALCULATION COMPLETED SUCCESSFULLY
+======================================

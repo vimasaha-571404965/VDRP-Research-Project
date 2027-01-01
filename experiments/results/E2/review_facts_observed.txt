@@ -1,0 +1,34 @@
+2. Review extracted facts
+Dataset name   HUMAN_PROVIDED   (p.1)
+
+Quote: a dataset is collected from UCI repository consisting of 252 cases was utilised
+
+Parkinson's Disease Speech Features
+Dataset URL (optional)   MISSING   (no page)
+
+Quote: —
+
+Target column   HUMAN_PROVIDED   (p.1)
+
+Quote: with 188 cases classified as Parkinson’s disease and 64 cases classified as non-Parkinson’s disease.
+
+class
+Model family   HUMAN_PROVIDED   (p.1)
+
+Quote: The results of our study indicate that the K-nearest neighbours (KNN) algorithm demonstrated a peak accuracy of 98.52% and an average accuracy of 97.33%, surpassing the performance of previously established models.
+
+K-Nearest Neighbour
+Split protocol (optional)   HUMAN_PROVIDED   (p.2)
+
+Quote: fit each model five times on the dataset, switching around which rows are designated as train and which as test each time.
+
+70:30
+Random seed (optional)   MISSING   (no page)
+
+Quote: —
+
+Primary claim (accuracy)   HUMAN_PROVIDED   (p.1)
+
+Quote: The results of our study indicate that the K-nearest neighbours (KNN) algorithm demonstrated a peak accuracy of 98.52% and an average accuracy of 97.33%, surpassing the performance of previously established models.
+
+0.9852

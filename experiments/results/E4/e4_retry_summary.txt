@@ -1,0 +1,45 @@
+E4 CONTROLLED ABLATION - DIAGNOSTIC RETRY SUMMARY
+
+Original controlled comparison:
+Full VDRP: INCONSISTENT (R7)
+No Evidence: API Error 503
+No Audit: INCONSISTENT (R7)
+No Repair: IMPLEMENTATION_FAILURE (R4)
+
+No Evidence diagnostic retries:
+
+Original failed run:
+Run ID: run-b6b3b41334
+Status: error
+Error: HTTP 503
+
+First retry:
+Run ID: run-dbb1f3c083
+Status: error
+Error: HTTP 503
+
+Second retry:
+Run ID: run-31de593e0d
+Status: completed
+Verdict: INCONSISTENT
+Rule: R7
+Attempts: 1
+Tokens: 16613
+
+OBSERVATION:
+The No Evidence configuration successfully completed
+during the second diagnostic retry.
+
+The completed retry produced an INCONSISTENT
+verdict under rule R7.
+
+LIMITATION:
+The successful retry was performed separately
+from the original controlled comparison.
+
+It should be treated as a diagnostic result,
+not as a replacement for the original failed run.
+
+NEXT STEP:
+Review the experimental conditions and retry policy
+before drawing formal ablation conclusions.

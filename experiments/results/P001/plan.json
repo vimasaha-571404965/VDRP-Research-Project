@@ -1,0 +1,32 @@
+{
+  "dataset_name": "Parkinson's Disease Speech Features",
+  "target": "class",
+  "model_family": "K-Nearest Neighbour",
+  "split_protocol": "70:30",
+  "test_size": 0.2,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "metrics": [
+    "accuracy",
+    "accuracy",
+    "auroc",
+    "precision",
+    "recall",
+    "f1"
+  ],
+  "preprocessing": [],
+  "hyperparameters": {},
+  "assumptions": [
+    "Hyperparameters not fully specified; using library defaults.",
+    "Random seed unspecified; using default seeds [0, 1, 2, 3, 4].",
+    "Preprocessing unspecified; applying only what is needed to run (impute/encode) inside the pipeline.",
+    "Averaging unspecified for precision; using binary for 2 classes or macro otherwise.",
+    "Averaging unspecified for recall; using binary for 2 classes or macro otherwise.",
+    "Averaging unspecified for f1; using binary for 2 classes or macro otherwise."
+  ]
+}

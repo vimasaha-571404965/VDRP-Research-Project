@@ -1,0 +1,5 @@
+script_id	paper_id	bug_type	expected_rule	detected_rules	detected	notes
+clean	P001	None	None	None	No	No audit findings
+bug_scaling	P001	Scaling before split	A1	A1	Yes	Expected rule detected
+bug_evaluation	P001	Training data evaluation	A2	A2	Yes	Expected rule detected
+bug_split	P001	Incorrect split size	A3	A3	Yes	Expected rule detected

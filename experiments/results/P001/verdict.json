@@ -1,0 +1,47 @@
+{
+  "paper_id": "P001",
+  "system": "full_vdrp",
+  "verdict": "INCONSISTENT",
+  "rule": "R7",
+  "human_assisted": true,
+  "tolerance_pp": 2,
+  "evaluated_claims": 5,
+  "matched_claims": 0,
+  "metrics": [
+    {
+      "metric": "accuracy",
+      "claimed_pct": 98.52,
+      "reproduced_mean_pct": 81.57894736842105,
+      "abs_diff_pct": 16.94105263157895,
+      "within_tolerance": false
+    },
+    {
+      "metric": "auroc",
+      "claimed_pct": 97.3,
+      "reproduced_mean_pct": 93.05423190378943,
+      "abs_diff_pct": 4.24576809621057,
+      "within_tolerance": false
+    },
+    {
+      "metric": "precision",
+      "claimed_pct": 98,
+      "reproduced_mean_pct": 94.38875418606608,
+      "abs_diff_pct": 3.61124581393392,
+      "within_tolerance": false
+    },
+    {
+      "metric": "recall",
+      "claimed_pct": 98,
+      "reproduced_mean_pct": 80,
+      "abs_diff_pct": 18,
+      "within_tolerance": false
+    },
+    {
+      "metric": "f1",
+      "claimed_pct": 97,
+      "reproduced_mean_pct": 86.52288239117381,
+      "abs_diff_pct": 10.47711760882619,
+      "within_tolerance": false
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+configuration,run_id,status,verdict,rule,attempts,tokens,error
+no_evidence.yaml,run-31de593e0d,completed,INCONSISTENT,R7,1,16613,

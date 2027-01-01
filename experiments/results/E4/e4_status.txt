@@ -1,0 +1,27 @@
+EXPERIMENT E4 STATUS
+
+Pilot execution: COMPLETED
+
+Controlled comparison:
+PARTIALLY COMPLETED
+
+Full VDRP:
+INCONSISTENT (R7)
+
+No Evidence:
+Original controlled run failed (HTTP 503).
+Separate diagnostic retry completed.
+Verdict: INCONSISTENT (R7).
+
+No Audit:
+INCONSISTENT (R7)
+
+No Repair:
+IMPLEMENTATION_FAILURE (R4)
+
+Research conclusion:
+Preliminary observations available.
+Formal controlled comparison remains incomplete.
+
+Next:
+Proceed to E5 while preserving E4 evidence.

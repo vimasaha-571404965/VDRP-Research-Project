@@ -1,0 +1,63 @@
+EXPERIMENT E5: GENERALIZATION STUDY
+
+Study status:
+PILOT COMPLETED
+FORMAL GENERALIZATION INCOMPLETE
+
+Paper ID: P001
+
+Paper:
+Exploring Binary Classification Models
+for Parkinson's Disease Detection
+
+Category:
+Basic Machine Learning
+
+Dataset:
+pd_speech_features.csv
+
+Run ID:
+run-6c67f48929
+
+Execution status:
+COMPLETED
+
+Final verdict:
+INCONSISTENT
+
+Rule:
+R7
+
+Code attempts:
+1
+
+Reported tokens:
+0 (usage tracking requires verification)
+
+API error:
+None
+
+Observations:
+The full VDRP configuration completed its run
+and produced an INCONSISTENT (R7) verdict.
+
+The result is consistent with the earlier
+P001 E4 full-configuration verdict.
+
+Limitations:
+Only one research paper was evaluated.
+
+Deep learning and text classification
+categories have not been evaluated.
+
+The paper text was truncated because
+it exceeded the configured token cap.
+
+No cross-category generalization conclusion
+can be established from this pilot.
+
+Conclusion:
+E5 pilot execution completed successfully.
+
+Formal generalization evaluation remains
+incomplete.

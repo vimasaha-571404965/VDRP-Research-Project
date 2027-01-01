@@ -1,0 +1,18 @@
+Experiment: E4 Controlled Ablation
+Configuration: no_evidence.yaml
+
+Run ID: run-b6b3b41334
+Status: error
+Verdict: Not produced
+Error: HTTP 503
+
+Failure stage: Code generation
+Component: LLM gateway
+
+Interpretation:
+The API request failed during code generation.
+This run cannot be used to assess the effect
+of disabling evidence checking.
+
+Action:
+Preserve the failed run and record it separately.

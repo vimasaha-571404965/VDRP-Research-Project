@@ -1,0 +1,15 @@
+
+Script: bug_evaluation.py
+Clean: False
+A2 Critical 31 Metric 'accuracy_score' is evaluated on training data.
+
+Script: bug_scaling.py
+Clean: False
+A1 Critical 13 'scaler.fit_transform' runs on full data before train_test_split (line 15).
+
+Script: bug_split.py
+Clean: False
+A3 Major 13 train_test_split uses test_size=0.2, which differs from expected 0.3.
+
+Script: clean.py
+Clean: True

@@ -1,0 +1,2 @@
+configuration,run_id,status,verdict,rule,attempts,tokens,error
+no_evidence.yaml,run-dbb1f3c083,error,,,0,,Error code: 503

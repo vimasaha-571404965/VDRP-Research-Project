@@ -1,0 +1,30 @@
+Experiment: E2 Missing Information Detection
+Paper ID: P001
+
+Source:
+runs/run-cf77319503/spec.json
+
+Observed fields:
+
+Random seed:
+MISSING
+
+Split protocol:
+HUMAN_PROVIDED (70:30)
+
+Preprocessing:
+UNCERTAIN (four operations extracted)
+
+Hyperparameters:
+Empty object
+
+Dataset link:
+MISSING
+
+Metric names:
+Accuracy, AUROC, precision, recall and F1 identified.
+
+Important limitation:
+This spec.json contains human-provided corrections.
+It cannot be treated as a complete record of
+VDRP's original automatic predictions.

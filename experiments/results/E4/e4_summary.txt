@@ -1,0 +1,33 @@
+E4 ABLATION STUDY - P001 PILOT
+
+Full VDRP:
+Verdict: INCONSISTENT (R7)
+Execution: Successful
+Code attempts recorded: 1
+
+Without Evidence Checking:
+Verdict: NOT_ASSESSABLE (R3)
+Execution: Not reached
+Code attempts recorded: 0
+Limitation: Human corrections were not applied.
+
+Without Audit:
+Verdict: INCONSISTENT (R7)
+Execution: Successful
+Code attempts recorded: 1
+
+Without Repair:
+Verdict: IMPLEMENTATION_FAILURE (R4)
+Execution: Failed
+Reason: Missing imblearn dependency
+Code attempts recorded: 0
+
+Interpretation:
+Automatic repair contributed to successful execution in this pilot.
+Disabling audit did not change the reported final metrics.
+Evidence-checking ablation requires a controlled rerun.
+
+Limitations:
+Single paper.
+Human-assisted conditions differ.
+Results are not sufficient for general conclusions.
